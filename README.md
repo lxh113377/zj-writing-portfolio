@@ -13,3 +13,7 @@ HTML + CSS + 原生 JavaScript。滚动进度条、IntersectionObserver 入场�
 
 ## 预览
 https://lxh113377.github.io/zj-writing-portfolio/
+
+## 作者
+
+<img src="avatar.png" width="160" alt="author avatar">
